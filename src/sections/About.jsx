@@ -68,8 +68,8 @@ const About = () => {
                 <div className="text-sm text-gray-500 dark:text-gray-400">Projects Completed</div>
               </div>
               <div className="glass p-4 rounded-xl border border-gray-200 dark:border-gray-800">
-                <div className="text-3xl font-bold text-secondary mb-1">1+</div>
-                <div className="text-sm text-gray-500 dark:text-gray-400">Years Experience</div>
+                <div className="text-3xl font-bold text-secondary mb-1">8+</div>
+                <div className="text-sm text-gray-500 dark:text-gray-400">Months Experience</div>
               </div>
             </div>
           </motion.div>
