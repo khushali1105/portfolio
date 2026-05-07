@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Code2 } from 'lucide-react';
-import { FaGithub } from 'react-icons/fa';
+import { Code2 } from 'lucide-react';
 
 const Projects = () => {
   const [filter, setFilter] = useState('All');
@@ -67,7 +66,7 @@ const Projects = () => {
         "Advanced data validations"
       ],
       tech: ["Node.js", "Express.js", "PostgreSQL", "Sequelize"],
-      image: "https://images.unsplash.com/photo-1592991538534-00972b6f59b5?auto=format&fit=crop&q=80&w=800",
+      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=800",
       github: "#",
       live: "#"
     },
@@ -171,14 +170,7 @@ const Projects = () => {
                     alt={project.title} 
                     className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
                   />
-                  <div className="absolute top-4 right-4 z-20 flex gap-2">
-                    <a href={project.github} className="p-2 glass rounded-full hover:bg-white dark:hover:bg-dark hover:text-primary transition-colors">
-                      <FaGithub size={18} />
-                    </a>
-                    <a href={project.live} className="p-2 glass rounded-full hover:bg-white dark:hover:bg-dark hover:text-primary transition-colors">
-                      <ExternalLink size={18} />
-                    </a>
-                  </div>
+
                 </div>
 
                 {/* Content Section */}
